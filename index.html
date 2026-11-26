@@ -488,6 +488,267 @@ footer{padding:28px 0;color:#7f8aa4;text-align:center;border-top:1px solid var(-
     }
 }
 
+/* ===== MOBILE RESPONSIVE IMPROVEMENTS ===== */
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img, iframe {
+    max-width: 100%;
+}
+
+.wrap {
+    width: min(1100px, 90%);
+}
+
+/* Navigation */
+.nav {
+    min-height: 72px;
+    height: auto;
+    padding: 15px 0;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+}
+
+/* Hero */
+.hero {
+    width: 90%;
+    gap: 25px;
+}
+
+.profile-photo {
+    width: min(270px, 65vw);
+    height: min(270px, 65vw);
+}
+
+.orbit {
+    max-width: 85vw;
+    max-height: 85vw;
+}
+
+/* Resume button */
+.resume-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: auto;
+    max-width: 100%;
+    padding: 14px 22px;
+    text-align: center;
+}
+
+/* Buttons */
+.actions {
+    justify-content: center;
+    gap: 12px;
+}
+
+.actions .btn {
+    max-width: 100%;
+}
+
+/* Certificate cards */
+.certificate-grid {
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+}
+
+.certificate-card {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.certificate-actions a {
+    max-width: 100%;
+}
+
+/* Contact */
+.contact {
+    min-width: 0;
+    flex-wrap: wrap;
+}
+
+.contact-links {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .certificate-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .wrap {
+        width: 92%;
+    }
+
+    .nav {
+        justify-content: center;
+    }
+
+    .brand {
+        width: 100%;
+        text-align: center;
+    }
+
+    .links {
+        width: 100%;
+        gap: 10px 14px;
+        font-size: 0.78rem;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 55px 0;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: clamp(2.6rem, 11vw, 3.8rem);
+        letter-spacing: -2px;
+    }
+
+    .eyebrow {
+        font-size: 0.7rem;
+        letter-spacing: 1px;
+    }
+
+    .lead {
+        font-size: 1rem;
+    }
+
+    .profile {
+        min-height: 280px;
+        overflow: hidden;
+    }
+
+    .orb {
+        width: 200px;
+        height: 200px;
+    }
+
+    .orbit {
+        width: 260px;
+        height: 260px;
+    }
+
+    .initials {
+        font-size: 3rem;
+    }
+
+    .floating {
+        font-size: 0.72rem;
+        padding: 8px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+
+    .section-head h2 {
+        font-size: 1.7rem;
+    }
+
+    .grid,
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills {
+        gap: 9px;
+    }
+
+    .skill {
+        font-size: 0.85rem;
+        padding: 10px 12px;
+    }
+
+    .contact {
+        padding: 22px;
+    }
+
+    .contact-links a {
+        font-size: 0.85rem;
+    }
+
+    #certifications {
+        padding: 55px 4%;
+    }
+
+    .certificate-heading h2 {
+        font-size: 30px;
+    }
+
+    .certificate-filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 9px 13px;
+        font-size: 0.8rem;
+    }
+
+    .certificate-card h3 {
+        min-height: auto;
+    }
+
+    .modal-content {
+        width: 100%;
+        height: 85dvh;
+    }
+
+    .modal-header h3 {
+        font-size: 15px;
+    }
+
+    .resume-btn {
+        padding: 13px 20px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 360px) {
+    .links {
+        gap: 8px;
+        font-size: 0.7rem;
+    }
+
+    .actions .btn {
+        width: 100%;
+    }
+
+    .resume-btn {
+        width: 100%;
+    }
+}
+
 </style>
 </style>
 
@@ -496,7 +757,13 @@ footer{padding:28px 0;color:#7f8aa4;text-align:center;border-top:1px solid var(-
 <nav><div class="wrap nav"><a class="brand" href="#home">KEERTHANA<span>.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></div></nav>
 <main>
 <header class="wrap hero" id="home">
- <div><div class="eyebrow">Data Entry Operator-Fresher | Aspiring Data Analyst | B.Tech IT Student</div><h1>Hi, I'm<br><span>Keerthana B.</span></h1><p class="lead">A motivated B.Tech Information Technology student with training in MS Excel and computer applications. I enjoy working with information, keeping records accurate, and learning new digital tools.</p><div class="actions"><a class="btn primary" href="#contact">Get in touch ↗</a><a class="btn" href="#about">Explore portfolio ↓</a> <a href="keerthana_resume.pdf" download="keerthana_resume.pdf" class="resume-btn"<i class="fas fa-download"></i> Download Resume </a></div></div>
+ <div><div class="eyebrow">Data Entry Operator-Fresher | Aspiring Data Analyst | B.Tech IT Student</div><h1>Hi, I'm<br><span>Keerthana B.</span></h1><p class="lead">A motivated B.Tech Information Technology student with training in MS Excel and computer applications. I enjoy working with information, keeping records accurate, and learning new digital tools.</p><div class="actions"><a class="btn primary" href="#contact">Get in touch ↗</a><a class="btn" href="#about">Explore portfolio ↓</a><a href="keerthana_resume.pdf"
+   download="keerthana_resume.pdf"
+   class="resume-btn">
+   <i class="fas fa-download"></i> Download Resume
+</a>
+</div>
+</div>
  <div class="profile">
     <div class="orbit"></div>
 
@@ -516,7 +783,7 @@ footer{padding:28px 0;color:#7f8aa4;text-align:center;border-top:1px solid var(-
 <div class="event"><small>381 MARKS</small><h3>Higher Secondary (12th)</h3><p>Government Girls Higher Secondary School, Padhirivedu</p></div>
 <div class="event"><small>370 MARKS</small><h3>SSLC (10th)</h3><p>Government Girls Higher Secondary School, Padhirivedu</p></div>
 </div></div></section>
-<section id="certifications"><div class="wrap"><div class="section-head"><div class="eyebrow">05 / Certifications</div><h2>Courses & workshops</h2></div><div class="grid">
+<section id="courses"><div class="wrap"><div class="section-head"><div class="eyebrow">05 / Course Completion</div><h2>Courses & Workshops</h2><a href="#courses">Courses</a></div><div class="grid">
 <div class="card"><h3>Introduction to MS Excel</h3><p>HP LIFE · May 2026</p></div><div class="card"><h3>30 Days Python Micro Course</h3><p>SkillCourse · April 2026</p></div><div class="card"><h3>Gen AI Training</h3><p>Corizo · September–October 2026</p></div><div class="card"><h3>UI Design Using Gen-AI Tools Workshop</h3><p>Exadata Club, SRMIST · August 2026</p></div><div class="card"><h3>Frontend Bootcamp: Events in JavaScript</h3><p>NoviTech R&D · February 2026</p></div><div class="card"><h3>Professional Networking for Career Growth</h3><p>HP LIFE · May 2026</p></div><div class="card"><h3>Critical Thinking in the AI Era</h3><p>HP LIFE · May 2026</p></div><div class="card"><h3>Trust and Security with Google Cloud</h3><p>HP LIFE · May 2026</p></div><div class="card"><h3>Weblica / CyberSentinel 2K26</h3><p>Symposium participation · October 2026</p></div></div></div></section>
 <!-- ================= CERTIFICATES SECTION ================= -->
 
