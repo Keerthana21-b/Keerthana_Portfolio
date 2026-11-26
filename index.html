@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Keerthana B — Data Entry Operator fresher and B.Tech Information Technology student.">
+<title>Keerthana B | Portfolio</title>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--bg:#090d1b;--panel:#11182b;--text:#f4f6ff;--muted:#aab4ca;--accent:#8b7cff;--cyan:#57d9e8;--line:rgba(255,255,255,.11)}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 80% 0%,#24204b 0,transparent 38%),radial-gradient(ellipse at 0% 55%,#102e43 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(9,13,27,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.5px}.brand span{color:var(--cyan)}.links{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.links a:hover{color:white}
+.hero{min-height:680px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:45px;padding:80px 0}
+.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(3rem,7vw,5.7rem);line-height:1.02;letter-spacing:-3px;margin:18px 0}
+h1 span{background:linear-gradient(100deg,var(--cyan),#a99aff 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.13rem;color:var(--muted);max-width:620px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 20px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:.25s}.btn.primary{background:linear-gradient(110deg,#7667ef,#3bbfd1);color:#07101c;border:0}.btn:hover{transform:translateY(-4px);box-shadow:0 12px 35px #0005}
+.profile{position:relative;display:grid;place-items:center;min-height:350px}.orb{width:270px;height:270px;border-radius:50%;background:linear-gradient(145deg,#8b7cff,#50d9e4);filter:blur(1px);opacity:.9;animation:float 5s ease-in-out infinite;box-shadow:0 0 90px #6e68ff55}.orbit{position:absolute;width:340px;height:340px;border:1px solid #a5a1ff66;border-radius:50%;animation:spin 18s linear infinite}.orbit:after{content:"";position:absolute;width:13px;height:13px;background:var(--cyan);border-radius:50%;top:48px;left:42px;box-shadow:0 0 20px var(--cyan)}.initials{position:absolute;font-size:5rem;font-weight:900;color:#10152a;text-shadow:0 2px 0 #ffffff55}
+.floating{position:absolute;background:#151e34;border:1px solid var(--line);padding:10px 14px;border-radius:12px;color:#dce5ff;box-shadow:0 12px 30px #0005;font-size:.85rem;animation:float 4s ease-in-out infinite}.f1{top:15%;right:-5%}.f2{bottom:15%;left:-5%;animation-delay:-2s}
+section{padding:78px 0}.section-head{margin-bottom:32px}.section-head h2{font-size:2.1rem;margin:4px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:linear-gradient(145deg,rgba(22,31,54,.92),rgba(15,21,38,.88));border:1px solid var(--line);border-radius:20px;padding:25px;transition:.3s;opacity:0;transform:translateY(22px)}.card.show{opacity:1;transform:translateY(0)}.card:hover{border-color:#8b7cff88;transform:translateY(-5px)}
+.card h3{margin:0 0 10px;font-size:1.12rem}.card p{margin:0;color:var(--muted)}.tagrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}.tag{font-size:.8rem;color:#d8d9ff;background:#8278ff1c;border:1px solid #8278ff44;padding:6px 10px;border-radius:999px}
+.skills{display:flex;flex-wrap:wrap;gap:12px}.skill{padding:13px 17px;border-radius:13px;background:#151e34;border:1px solid var(--line);color:#e6eaff;transition:.25s}.skill:hover{transform:translateY(-4px);border-color:var(--cyan)}
+.timeline{border-left:1px solid #7169c9;padding-left:25px;margin-left:8px}.event{position:relative;margin:0 0 28px}.event:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--cyan);left:-31px;top:7px;box-shadow:0 0 15px var(--cyan)}.event small{color:var(--cyan);font-weight:700}.event h3{margin:4px 0}.event p{margin:0;color:var(--muted)}
+.contact{background:linear-gradient(120deg,#24205288,#0e344488);border:1px solid var(--line);border-radius:24px;padding:35px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact p{color:var(--muted);margin-bottom:0}.contact-links{display:grid;gap:10px;color:#dce5ff}.contact-links a:hover{color:var(--cyan)}
+footer{padding:28px 0;color:#7f8aa4;text-align:center;border-top:1px solid var(--line);font-size:.85rem}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:760px){.links{gap:12px;font-size:.78rem}.hero{grid-template-columns:1fr;text-align:center;padding:65px 0}.lead{margin:auto}.actions{justify-content:center}.profile{min-height:300px}.orb{width:210px;height:210px}.orbit{width:270px;height:270px}.initials{font-size:4rem}.f1{right:0}.f2{left:0}.grid{grid-template-columns:1fr}.contact{display:block}.contact-links{margin-top:20px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+.profile-photo {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #8b7cff;
+    box-shadow: 0 0 50px #6e68ff88;
+    position: relative;
+    z-index: 2;
+}
+.resume-btn {
+    display: inline-block;
+    padding: 14px 120px;
+    margin-top: 15px;
+    background: linear-gradient(90deg, #a855f7, #22d3ee);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px #a855f7;
+}
+.actions .btn {
+    width: 180px;
+    height: 50px;
+    padding: 0 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.certificate-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: linear-gradient(110deg, #7667ef, #3bbfd1);
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.certificate-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px #7667ef88;
+}
+
+#certifications {
+    padding: 100px 7%;
+    background: #080d1a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.certificate-wrap {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.certificate-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-tag {
+    color: #00e5ff;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.certificate-heading h2 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.certificate-heading h2 span {
+    color: #00e5ff;
+}
+
+.certificate-heading p {
+    color: #aab4c8;
+}
+
+.certificate-count {
+    display: inline-flex;
+    flex-direction: column;
+    margin-top: 20px;
+    padding: 15px 35px;
+    background: #111e35;
+    border: 1px solid #00e5ff;
+    border-radius: 15px;
+    color: #00e5ff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.certificate-count small {
+    color: #b7c3d8;
+    font-size: 12px;
+}
+
+.certificate-search {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.certificate-search input {
+    width: min(100%, 450px);
+    padding: 15px;
+    border-radius: 30px;
+    border: 1px solid #00e5ff;
+    outline: none;
+    background: #111e35;
+    color: white;
+    font-size: 15px;
+}
+
+.certificate-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background: #14213a;
+    border: 1px solid #344766;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #00cfe8;
+    color: #07111e;
+    border-color: #00cfe8;
+}
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.certificate-card {
+    background: linear-gradient(145deg, #14213a, #0c1528);
+    border: 1px solid #263d5c;
+    border-radius: 18px;
+    padding: 28px 22px;
+    text-align: center;
+    transition: 0.4s ease;
+    animation: certificateAppear 0.7s ease both;
+}
+
+.certificate-card:hover {
+    transform: translateY(-10px);
+    border-color: #00e5ff;
+    box-shadow: 0 10px 35px rgba(0, 229, 255, 0.18);
+}
+
+.certificate-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.certificate-label {
+    display: inline-block;
+    color: #00e5ff;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.certificate-card h3 {
+    font-size: 19px;
+    min-height: 48px;
+    margin: 10px 0;
+}
+
+.certificate-card p {
+    font-size: 13px;
+    color: #aab4c8;
+    min-height: 20px;
+}
+
+.certificate-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.certificate-actions a {
+    text-decoration: none;
+    padding: 10px 13px;
+    border-radius: 8px;
+    font-size: 12px;
+    background: #00cfe8;
+    color: #07111e;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.certificate-actions a:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+#noCertificates {
+    text-align: center;
+    color: #00e5ff;
+    margin-top: 30px;
+}
+
+@keyframes certificateAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 900px) {
+    .certificate-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    #certifications {
+        padding: 70px 5%;
+    }
+
+    .certificate-heading h2 {
+        font-size: 32px;
+    }
+
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certificate-card {
+        padding: 25px 15px;
+    }
+}
+
+/* PREMIUM CERTIFICATE CARDS */
+
+.certificate-card {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        145deg,
+        #172943,
+        #10182c,
+        #18243d
+    );
+    border: 1px solid rgba(0, 229, 255, 0.25);
+    border-radius: 22px;
+    padding: 30px 22px;
+    transition: all 0.4s ease;
+    transform-style: preserve-3d;
+}
+
+.certificate-card::before {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -100%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(0, 229, 255, 0.12),
+        transparent
+    );
+    transition: 0.6s;
+}
+
+.certificate-card:hover::before {
+    top: 100%;
+    left: 100%;
+}
+
+.certificate-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    border-color: #00e5ff;
+    box-shadow:
+        0 0 15px rgba(0,229,255,0.25),
+        0 15px 40px rgba(0,229,255,0.12);
+}
+
+.certificate-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 75px;
+    height: 75px;
+    border-radius: 20px;
+    background: rgba(0,229,255,0.1);
+    border: 1px solid rgba(0,229,255,0.3);
+    font-size: 38px;
+    transition: 0.4s;
+}
+
+/* Rotate icon only while hovering */
+
+.certificate-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: none;
+    transform: rotateY(0deg);
+}
+
+.certificate-card:hover .certificate-icon {
+    animation: iconRotate 0.8s ease-in-out;
+}
+
+@keyframes iconRotate {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+.certificate-card h3 {
+    color: #ffffff;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+.certificate-card p {
+    color: #aabbd2;
+    line-height: 1.7;
+}
+
+.certificate-actions a {
+    border: 1px solid #00e5ff;
+    box-shadow: 0 0 8px rgba(0,229,255,0.12);
+}
+
+.certificate-actions a:hover {
+    box-shadow: 0 0 20px rgba(0,229,255,0.4);
+}
+
+
+/* CERTIFICATE PREVIEW POPUP */
+
+.certificate-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(10px);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.certificate-modal.show {
+    display: flex;
+    animation: modalFade 0.3s ease;
+}
+
+.modal-content {
+    width: 90%;
+    max-width: 900px;
+    height: 85vh;
+    background: #111e35;
+    border: 1px solid #00e5ff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 35px rgba(0,229,255,0.25);
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 22px;
+    color: white;
+    border-bottom: 1px solid #29425e;
+}
+
+.modal-header h3 {
+    font-size: 18px;
+}
+
+#closeCertificate {
+    background: transparent;
+    color: #00e5ff;
+    border: none;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+#certificateFrame {
+    width: 100%;
+    flex: 1;
+    border: none;
+    background: white;
+}
+
+.modal-footer {
+    padding: 15px;
+    text-align: center;
+}
+
+.modal-footer a {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #00e5ff;
+    color: #07111e;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+@keyframes modalFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media(max-width:600px) {
+    .modal-content {
+        width: 100%;
+        height: 85vh;
+    }
+}
+
+</style>
+</style>
+
+</head>
+<body>
+<nav><div class="wrap nav"><a class="brand" href="#home">KEERTHANA<span>.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></div></nav>
+<main>
+<header class="wrap hero" id="home">
+ <div><div class="eyebrow">Data Entry Operator-Fresher | Aspiring Data Analyst | B.Tech IT Student</div><h1>Hi, I'm<br><span>Keerthana B.</span></h1><p class="lead">A motivated B.Tech Information Technology student with training in MS Excel and computer applications. I enjoy working with information, keeping records accurate, and learning new digital tools.</p><div class="actions"><a class="btn primary" href="#contact">Get in touch ↗</a><a class="btn" href="#about">Explore portfolio ↓</a> <a href="keerthana_resume.pdf" download="keerthana_resume.pdf" class="resume-btn"<i class="fas fa-download"></i> Download Resume </a></div></div>
+ <div class="profile">
+    <div class="orbit"></div>
+
+    <img src="keerthana.jpg" alt="Keerthana B"
+         class="profile-photo">
+
+    <div class="floating f1">Detail-oriented</div>
+    <div class="floating f2">Always learning ✦</div>
+</div>
+</header>
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">01 / About</div><h2>Focused on accuracy. Ready to grow.</h2><p>My career objective and strengths</p></div><div class="card show"><p>Motivated B.Tech Information Technology student seeking an entry-level Data Entry role. Trained in MS Excel and computer applications, with knowledge of Word, PowerPoint, Windows and basic Python. Eager to support accurate data entry, document preparation and record management while learning workplace processes.</p><div class="tagrow"><span class="tag">Attention to detail</span><span class="tag">Time management</span><span class="tag">Quick learner</span><span class="tag">Responsible</span><span class="tag">Willingness to learn</span></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="section-head"><div class="eyebrow">02 / Skills</div><h2>Tools I work with</h2><p>Technical skills listed in my resume</p></div><div class="skills"><span class="skill">MS Excel</span><span class="skill">MS Word</span><span class="skill">MS PowerPoint</span><span class="skill">MS Windows</span><span class="skill">Basic computer operations</span><span class="skill">Internet & email</span><span class="skill">Python basics</span><span class="skill">ChatGPT</span></div></div></section>
+<section id="experience"><div class="wrap"><div class="section-head"><div class="eyebrow">03 / Experience & Projects</div><h2>Learning through practice</h2></div><div class="grid"><article class="card"><h3>Gen AI Intern</h3><p><strong>Corizo Edutech · Remote</strong><br>05 September – 05 October 2026</p><p style="margin-top:12px">Completed a one-month internship/training. The offer letter states that the role was unpaid.</p><div class="tagrow"><span class="tag">Generative AI</span><span class="tag">Training</span></div></article><article class="card"><h3>Digital Clock in Python</h3><p><strong>DCA Project</strong><br>A digital clock project created using Python as part of the Diploma in Computer Application.</p><div class="tagrow"><span class="tag">Python basics</span><span class="tag">DCA project</span></div></article></div></div></section>
+<section id="education"><div class="wrap"><div class="section-head"><div class="eyebrow">04 / Education</div><h2>Education & learning</h2></div><div class="timeline">
+<div class="event"><small>EXPECTED 2029</small><h3>B.Tech – Information Technology</h3><p>T.J.S. Engineering College</p></div>
+<div class="event"><small>COMPLETED · GRADE A · MAY–NOVEMBER 2025</small><h3>Diploma in Computer Application (DCA)</h3><p>CSC Computer Education, Gummidipoondi</p></div>
+<div class="event"><small>381 MARKS</small><h3>Higher Secondary (12th)</h3><p>Government Girls Higher Secondary School, Padhirivedu</p></div>
+<div class="event"><small>370 MARKS</small><h3>SSLC (10th)</h3><p>Government Girls Higher Secondary School, Padhirivedu</p></div>
+</div></div></section>
+<section id="certifications"><div class="wrap"><div class="section-head"><div class="eyebrow">05 / Certifications</div><h2>Courses & workshops</h2></div><div class="grid">
+<div class="card"><h3>Introduction to MS Excel</h3><p>HP LIFE · May 2026</p></div><div class="card"><h3>30 Days Python Micro Course</h3><p>SkillCourse · April 2026</p></div><div class="card"><h3>Gen AI Training</h3><p>Corizo · September–October 2026</p></div><div class="card"><h3>UI Design Using Gen-AI Tools Workshop</h3><p>Exadata Club, SRMIST · August 2026</p></div><div class="card"><h3>Frontend Bootcamp: Events in JavaScript</h3><p>NoviTech R&D · February 2026</p></div><div class="card"><h3>Professional Networking for Career Growth</h3><p>HP LIFE · May 2026</p></div><div class="card"><h3>Critical Thinking in the AI Era</h3><p>HP LIFE · May 2026</p></div><div class="card"><h3>Trust and Security with Google Cloud</h3><p>HP LIFE · May 2026</p></div><div class="card"><h3>Weblica / CyberSentinel 2K26</h3><p>Symposium participation · October 2026</p></div></div></div></section>
+<!-- ================= CERTIFICATES SECTION ================= -->
+
+<section id="certifications">
+    <div class="certificate-wrap">
+
+        <div class="certificate-heading">
+            <span class="section-tag">MY ACHIEVEMENTS</span>
+            <h2>My <span>Certificates</span></h2>
+            <p>Learning, growing and building my technical skills.</p>
+
+            <div class="certificate-count">
+                <span id="certificateCount">15</span>+
+                <small>Certificates Earned</small>
+            </div>
+        </div>
+
+        <!-- Search -->
+        <div class="certificate-search">
+            <input
+                type="text"
+                id="certificateSearch"
+                placeholder="Search certificates..."
+            >
+        </div>
+
+        <!-- Category Filters -->
+        <div class="certificate-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="analytics">Data Analytics</button>
+            <button class="filter-btn" data-filter="development">Development</button>
+            <button class="filter-btn" data-filter="technology">Technology</button>
+            <button class="filter-btn" data-filter="professional">Professional Skills</button>
+        </div>
+
+        <!-- Certificate Cards -->
+        <div class="certificate-grid" id="certificateGrid">
+
+            <div class="certificate-card" data-category="analytics">
+                <div class="certificate-icon">📊</div>
+                <span class="certificate-label">Data Analytics</span>
+                <h3>30 Days Power BI Micro Course</h3>
+                <p>Power BI Training Certificate</p>
+                <div class="certificate-actions">
+                    <a href="certificates/30-days-power-bi.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/30-days-power-bi.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="professional">
+                <div class="certificate-icon">🧠</div>
+                <span class="certificate-label">Professional Skills</span>
+                <h3>Critical Thinking in the AI Era</h3>
+                <p>Critical Thinking Certification</p>
+                <div class="certificate-actions">
+                    <a href="certificates/critical-thinking.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/critical-thinking.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="technology">
+                <div class="certificate-icon">🔐</div>
+                <span class="certificate-label">Technology</span>
+                <h3>Cyber Bootcamp</h3>
+                <p>Cyber Security Training</p>
+                <div class="certificate-actions">
+                    <a href="certificates/cyber-bootcamp.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/cyber-bootcamp.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="analytics">
+                <div class="certificate-icon">📈</div>
+                <span class="certificate-label">Data Analytics</span>
+                <h3>Data Analyst Bootcamp</h3>
+                <p>Data Analytics Training</p>
+                <div class="certificate-actions">
+                    <a href="certificates/data-analyst-bootcamp.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/data-analyst-bootcamp.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="technology">
+                <div class="certificate-icon">💻</div>
+                <span class="certificate-label">Technology</span>
+                <h3>Diploma in Computer Applications</h3>
+                <p>DCA Certification</p>
+                <div class="certificate-actions">
+                    <a href="certificates/dca.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/dca.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="analytics">
+                <div class="certificate-icon">📑</div>
+                <span class="certificate-label">Data Analytics</span>
+                <h3>Microsoft Excel</h3>
+                <p>Excel Skills Certification</p>
+                <div class="certificate-actions">
+                    <a href="certificates/excel.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/excel.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="development">
+                <div class="certificate-icon">🌐</div>
+                <span class="certificate-label">Development</span>
+                <h3>Frontend Development Bootcamp</h3>
+                <p>Frontend Development Training</p>
+                <div class="certificate-actions">
+                    <a href="certificates/frontend-bootcamp.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/frontend-bootcamp.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="development">
+                <div class="certificate-icon">🚀</div>
+                <span class="certificate-label">Development</span>
+                <h3>Full Stack Development MasterClass</h3>
+                <p>Full Stack Development Training</p>
+                <div class="certificate-actions">
+                    <a href="certificates/full-stack-masterclass.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/full-stack-masterclass.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="technology">
+                <div class="certificate-icon">🤖</div>
+                <span class="certificate-label">Technology</span>
+                <h3>Generative AI</h3>
+                <p>GenAI Certification</p>
+                <div class="certificate-actions">
+                    <a href="certificates/genai.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/genai.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="professional">
+                <div class="certificate-icon">🤝</div>
+                <span class="certificate-label">Professional Skills</span>
+                <h3>Professional Networking for Career Growth</h3>
+                <p>Professional Development</p>
+                <div class="certificate-actions">
+                    <a href="certificates/professional-networking.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/professional-networking.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="development">
+                <div class="certificate-icon">🐍</div>
+                <span class="certificate-label">Development</span>
+                <h3>Python Programming</h3>
+                <p>Python Certification</p>
+                <div class="certificate-actions">
+                    <a href="certificates/python.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/python.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="professional">
+                <div class="certificate-icon">📉</div>
+                <span class="certificate-label">Professional Skills</span>
+                <h3>Stock Market & Trading</h3>
+                <p>Stock Market Learning</p>
+                <div class="certificate-actions">
+                    <a href="certificates/stock-market.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/stock-market.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="technology">
+                <div class="certificate-icon">☁️</div>
+                <span class="certificate-label">Technology</span>
+                <h3>Trust and Security with Google Cloud</h3>
+                <p>Google Cloud Learning</p>
+                <div class="certificate-actions">
+                    <a href="certificates/google-cloud-security.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/google-cloud-security.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="development">
+                <div class="certificate-icon">🎨</div>
+                <span class="certificate-label">Development</span>
+                <h3>UI Design Using Gen-AI Tools Workshop</h3>
+                <p>Exadata Club, SRMIST</p>
+                <div class="certificate-actions">
+                    <a href="certificates/ui-design.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/ui-design.pdf" download>Download</a>
+                </div>
+            </div>
+
+            <div class="certificate-card" data-category="professional">
+                <div class="certificate-icon">🎓</div>
+                <span class="certificate-label">Professional Skills</span>
+                <h3>Symposium Certificate</h3>
+                <p>Academic Achievement</p>
+                <div class="certificate-actions">
+                    <a href="certificates/vel-tech.pdf" target="_blank">View Certificate</a>
+                    <a href="certificates/vel-tech.pdf" download>Download</a>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noCertificates" style="display:none;">
+            No certificates found.
+        </p>
+
+    </div>
+</section>
+
+<!-- CERTIFICATE PREVIEW MODAL -->
+
+<div class="certificate-modal" id="certificateModal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+            <h3 id="modalTitle">Certificate Preview</h3>
+
+            <button id="closeCertificate" aria-label="Close preview">
+                &times;
+            </button>
+        </div>
+
+        <iframe
+            id="certificateFrame"
+            title="Certificate preview"
+            src=""
+        ></iframe>
+
+        <div class="modal-footer">
+            <a id="modalDownload" href="" download>
+                Download Certificate
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">06 / Contact</div><h2>Let's connect.</h2><p>Open to entry-level opportunities and learning experiences.</p></div>
+<div class="contact-links">
+    <a href="mailto:babukeerthana2110@gmail.com">
+        ✉ babukeerthana2110@gmail.com
+    </a>
+
+    <a href="tel:+918438756903">
+        ☎ +91 84387 56903
+    </a>
+    <span>⌖ Gummidipoondi, Tamil Nadu</span>
+
+     <a href="https://www.linkedin.com/in/keerthana-b-7715913ab/"
+       target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+
+    <a href="https://github.com/Keerthana21-b"
+       target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-github"></i> GitHub
+    </a>
+    
+</div>
+</div></section>
+
+
+</main><footer>© 2026 Keerthana B · Portfolio</footer>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.card:not(.show)').forEach(el=>observer.observe(el));
+</script>
+<!-- ================= CERTIFICATE JAVASCRIPT ================= -->
+
+<script>
+
+const searchInput = document.getElementById("certificateSearch");
+const filterButtons = document.querySelectorAll(".filter-btn");
+const certificateCards = document.querySelectorAll(".certificate-card");
+const noCertificates = document.getElementById("noCertificates");
+const certificateCount = document.getElementById("certificateCount");
+
+let activeFilter = "all";
+
+function filterCertificates() {
+
+    const searchText = searchInput.value.toLowerCase();
+    let visibleCount = 0;
+
+    certificateCards.forEach(card => {
+
+        const text = card.innerText.toLowerCase();
+        const category = card.dataset.category;
+
+        const matchesSearch = text.includes(searchText);
+        const matchesFilter =
+            activeFilter === "all" || category === activeFilter;
+
+        if (matchesSearch && matchesFilter) {
+            card.style.display = "block";
+            visibleCount++;
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+
+    noCertificates.style.display =
+        visibleCount === 0 ? "block" : "none";
+
+}
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        filterButtons.forEach(btn =>
+            btn.classList.remove("active")
+        );
+
+        button.classList.add("active");
+
+        activeFilter = button.dataset.filter;
+
+        filterCertificates();
+
+    });
+
+});
+
+searchInput.addEventListener("input", filterCertificates);
+
+certificateCount.textContent = certificateCards.length;
+
+
+/* CERTIFICATE PREVIEW FUNCTION */
+
+const modal = document.getElementById("certificateModal");
+const frame = document.getElementById("certificateFrame");
+const modalTitle = document.getElementById("modalTitle");
+const downloadLink = document.getElementById("modalDownload");
+
+document.querySelectorAll(
+    ".certificate-actions a:first-child"
+).forEach(button => {
+
+    button.removeAttribute("target");
+
+    button.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        const card = this.closest(".certificate-card");
+        const pdf = this.getAttribute("href");
+
+        if (!pdf || pdf === "#") return;
+
+        modalTitle.textContent =
+            card.querySelector("h3").textContent;
+
+        frame.src = pdf;
+        downloadLink.href = pdf;
+
+        modal.classList.add("show");
+        document.body.style.overflow = "hidden";
+    });
+
+});
+
+function closeCertificateModal() {
+    modal.classList.remove("show");
+    frame.src = "";
+    document.body.style.overflow = "";
+}
+
+document.getElementById("closeCertificate")
+    .addEventListener("click", closeCertificateModal);
+
+modal.addEventListener("click", function(event) {
+    if (event.target === modal) {
+        closeCertificateModal();
+    }
+});
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        closeCertificateModal();
+    }
+});
+
+
+</script>
+
+</body></html>
