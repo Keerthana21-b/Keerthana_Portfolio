@@ -542,19 +542,37 @@ img, iframe {
 
 /* Resume button */
 .resume-btn {
+    width: 372px;
+    height: 50px;
+    margin: 0;
+    padding: 0 15px;
     display: inline-flex;
-    justify-content: center;
     align-items: center;
-    gap: 8px;
-    width: auto;
-    max-width: 100%;
-    padding: 14px 22px;
-    text-align: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: linear-gradient(90deg, #a855f7, #22d3ee);
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.resume-row {
+    flex-basis: 100%;
+    width: 100%;
+    text-align: left;
+}
+
+.resume-btn {
+    margin-left: 0;
 }
 
 /* Buttons */
 .actions {
-    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
     gap: 12px;
 }
 
@@ -749,6 +767,7 @@ img, iframe {
     }
 }
 
+
 </style>
 </style>
 
@@ -757,12 +776,19 @@ img, iframe {
 <nav><div class="wrap nav"><a class="brand" href="#home">KEERTHANA<span>.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></div></nav>
 <main>
 <header class="wrap hero" id="home">
- <div><div class="eyebrow">Data Entry Operator-Fresher | Aspiring Data Analyst | B.Tech IT Student</div><h1>Hi, I'm<br><span>Keerthana B.</span></h1><p class="lead">A motivated B.Tech Information Technology student with training in MS Excel and computer applications. I enjoy working with information, keeping records accurate, and learning new digital tools.</p><div class="actions"><a class="btn primary" href="#contact">Get in touch ↗</a><a class="btn" href="#about">Explore portfolio ↓</a><a href="keerthana_resume.pdf"
-   download="keerthana_resume.pdf"
-   class="resume-btn">
-   <i class="fas fa-download"></i> Download Resume
-</a>
-</div>
+ <div><div class="eyebrow">Data Entry Operator-Fresher | Aspiring Data Analyst | B.Tech IT Student</div><h1>Hi, I'm<br><span>Keerthana B.</span></h1><p class="lead">A motivated B.Tech Information Technology student with training in MS Excel and computer applications. I enjoy working with information, keeping records accurate, and learning new digital tools.</p><div class="actions">
+    <a class="btn primary" href="#contact">Get in touch ↗</a>
+
+    <a class="btn" href="#about">Explore portfolio ↓</a>
+
+    <div class="resume-row">
+        <a href="keerthana_resume.pdf"
+           download="keerthana_resume.pdf"
+           class="resume-btn">
+            <i class="fas fa-download"></i> Download Resume
+        </a>
+    </div>
+</div></div>
 </div>
  <div class="profile">
     <div class="orbit"></div>
